@@ -20,6 +20,13 @@ contains a `.obsidian/` directory — check for that before assuming. If the vau
 `CLAUDE.md` (or similar convention file) documenting its folder structure, read it first; it
 often explains naming/organization rules that would otherwise look like problems.
 
+## Precision rule
+
+Never describe files as "identical," "the same," or "duplicated" unless you've actually compared
+their content (read both, or diff them). A shared filename, similar title, or matching line count
+is not verification — it's a lead. Say plainly what you checked vs. what you're assuming. This
+applies to every category below, but especially duplicate filenames and misplaced content.
+
 ## What to check
 
 1. **Broken wikilinks** — every `[[Note Name]]` and `![[Note Name]]` in every `.md` file must
@@ -35,9 +42,11 @@ often explains naming/organization rules that would otherwise look like problems
    produces wrong answers on vaults with inconsistent naming.
 3. **Duplicate filenames** — since links resolve vault-wide by filename, two files with the same
    name in different folders is a real collision risk. Flag any duplicates (notes and
-   attachments both). Before recommending a fix, check whether the duplicate is actually
-   deliberate (e.g. a raw-transcript/cleaned-notes/final-draft pipeline that intentionally reuses
-   a name across stages) — flag it either way, but say what you found.
+   attachments both). Check the actual content of each before reporting — same filename does not
+   mean same content (e.g. a raw transcript, personal notes, and an organized writeup of the same
+   lecture may intentionally reuse a name across pipeline stages). State clearly which you found:
+   same name + same content (true duplicate), or same name + different content (a naming
+   collision risk only, not a content problem) — these need different fixes.
 4. **Generic/unrenamed attachments** — files still named `Pasted image ....png` or similar that
    ARE referenced by a note (so not orphaned) are candidates for a more descriptive rename. List
    them, don't rename without asking — a good name requires actually looking at the image's
@@ -64,5 +73,7 @@ often explains naming/organization rules that would otherwise look like problems
    ## Possibly misplaced (N) — only items you actually verified
    ```
    Each item: the file path and the specific problem. Keep it scannable, not a wall of text.
-4. Do not move, rename, or delete anything yet. Ask what to do with each category (or let the
-   user say "fix all of it" — but the report comes first).
+4. Do not move, rename, or delete anything yet. Ask what to do with each category as its own
+   question, with options specific to that category's actual findings — do not bundle multiple
+   categories into a single blanket question (or let the user say "fix all of it" — but the
+   report comes first).
