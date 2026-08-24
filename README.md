@@ -2,7 +2,7 @@
 
 A collection of custom skills for [Claude Code](https://claude.ai/code) that turn it into a real Obsidian vault assistant — links between notes based on actually reading them, themed anthologies compiled from scattered sources, and health checks that catch what plugins miss.
 
-Sibling repo: [claude-code-skills](https://github.com/YahyaZekry/claude-code-skills) has the general-purpose skills (not Obsidian-specific).
+Sibling repo: [agent-skills](https://github.com/YahyaZekry/agent-skills) has the general-purpose skills (not Obsidian-specific).
 
 > **⚠️ Testing phase.** All skills in this repo are actively being tested and refined. Expect
 > behavior, structure, and skill boundaries to keep changing over the next couple of weeks as
@@ -24,7 +24,7 @@ Installs all three skills at once, plus the shared reference and the vault guard
 single unit.
 
 ```bash
-claude plugin marketplace add YahyaZekry/claude-code-obsidian-skills
+claude plugin marketplace add YahyaZekry/obsidian-skills
 claude plugin install obsidian-skills
 ```
 
@@ -34,8 +34,8 @@ If you only want one, each skill is also packaged standalone. The bundles are se
 the shared reference is copied in at build time.
 
 ```bash
-git clone https://github.com/YahyaZekry/claude-code-obsidian-skills.git
-claude skill install ./claude-code-obsidian-skills/vault-check.skill
+git clone https://github.com/YahyaZekry/obsidian-skills.git
+claude skill install ./obsidian-skills/vault-check.skill
 ```
 
 Or download the `.skill` file directly and install it:
