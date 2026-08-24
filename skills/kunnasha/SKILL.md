@@ -23,6 +23,9 @@ answer to reference. Reach for `kunnasha` when the target is a *theme*, *virtue*
 no single source defines completely — one that's addressed, described, or exemplified piecemeal
 across many notes, often narratively or devotionally rather than technically.
 
+> **Vault mechanics, Obsidian syntax, and the safety rules for writing into someone's notes:**
+> `references/obsidian.md`. Read it before your first write in a session.
+
 ## Scope
 
 Same as `connect`: a single note, a folder, or (if nothing is specified) ask rather than guess

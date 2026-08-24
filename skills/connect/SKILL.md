@@ -12,6 +12,9 @@ description: >
 Reads notes and draws real links between ones that actually relate — the thing embedding-based
 Obsidian plugins are typically bad at.
 
+> **Vault mechanics, Obsidian syntax, and the safety rules for writing into someone's notes:**
+> `references/obsidian.md`. Read it before your first write in a session.
+
 ## Scope
 
 The user gives you either:

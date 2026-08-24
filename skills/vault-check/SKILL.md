@@ -13,6 +13,9 @@ description: >
 Scans an Obsidian vault for real problems and reports them, grouped and scannable, before
 touching anything.
 
+> **Vault mechanics, Obsidian syntax, and the safety rules for writing into someone's notes:**
+> `references/obsidian.md`. Read it before your first write in a session.
+
 ## Which vault
 
 Ask which vault if it isn't obvious from context. A folder is probably a vault root if it
